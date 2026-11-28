@@ -22,3 +22,4 @@ Si una decisión se sustituye por otra, no se borra: se cambia su estado y se en
 | [0006](0006-una-rama-por-issue-de-jira.md) | Una rama por issue de Jira | Aceptada |
 | [0007](0007-diseno-definitivo.md) | Diseño definitivo: cristal sobre grafiti con texto legible | Aceptada |
 | [0008](0008-atribuciones-de-fotos-en-la-busqueda.md) | Las atribuciones de las fotos viajan en la búsqueda | Aceptada |
+| [0009](0009-licencia-de-los-repositorios.md) | Licencia AGPL-3.0 en los repositorios | Aceptada |

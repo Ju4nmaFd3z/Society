@@ -39,4 +39,8 @@ El trabajo del equipo se organiza en Jira y la documentación del proyecto se ce
 
 ## Licencia
 
-Pendiente de definir. Hasta entonces, todos los derechos reservados.
+Copyright (C) 2026 Juanma Fernández, Víctor Pagola y Pablo Jiménez.
+
+El código y la documentación se publican con la licencia [GNU AGPL v3.0](LICENSE) (`AGPL-3.0-only`). Ver la decisión [0009](docs/decisiones/0009-licencia-de-los-repositorios.md).
+
+El nombre Society, el logotipo y la mascota no entran en esta licencia y siguen con todos los derechos reservados.
