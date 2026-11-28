@@ -1,6 +1,6 @@
 # Guía de estilo
 
-Convenciones para que la documentación sea clara y homogénea, y para trabajar de forma ordenada entre dos personas en todos los repositorios del proyecto.
+Convenciones para que la documentación sea clara y homogénea, y para trabajar de forma ordenada entre las tres personas del equipo en todos los repositorios del proyecto.
 
 ## Redacción
 
