@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Última actualización: 28 de noviembre de 2026.
+Última actualización: 29 de noviembre de 2026.
 
 ## Hecho
 
@@ -45,7 +45,7 @@
 - `POST /restaurantes` en la API: da de alta el local en `CREADO`, desde Google (lee los datos con Place Details y guarda la web y el teléfono como canales) o a mano. Valida el cuerpo con zod y responde 409 `DUPLICADO` si el usuario ya tiene local o el local de Google es de otra cuenta. Ver [API propia](arquitectura/tecnica/api-propia.md).
 - Cola de trabajos y *worker* en la API: la tabla `trabajo`, las rutas internas `/trabajos/ejecutar` y `/trabajos/barrido`, y el aviso desde Supabase al insertar un trabajo y cada minuto. En producción desde el 27 de noviembre. Ver [Trabajos largos](arquitectura/tecnica/trabajos-largos.md).
 - `POST /restaurantes/{id}/analisis` en la API: crea el análisis con sus 5 pasos, lo encola para el *worker* y pone el alta en `ANALIZANDO`. `GET /restaurantes/mio` devuelve ya `analisisEnCursoId`. Los pasos del análisis se programan en el sprint 4.
-- Licencia AGPL-3.0 en los tres repositorios, con el texto oficial en `LICENSE`. El nombre, el logotipo y la mascota quedan fuera. Ver la decisión [0009](decisiones/0009-licencia-de-los-repositorios.md).
+- Licencia: todos los derechos reservados en los tres repositorios, con el aviso en `LICENSE`. Ver la decisión [0009](decisiones/0009-licencia-de-los-repositorios.md).
 - Documentación de producto: [visión](producto/vision.md) con lo que aporta Society y cómo funciona, y [alcance del MVP](producto/alcance.md) con las prioridades de cada pantalla.
 
 ## En curso
