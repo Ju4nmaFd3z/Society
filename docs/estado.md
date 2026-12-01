@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Última actualización: 29 de noviembre de 2026.
+Última actualización: 1 de diciembre de 2026.
 
 ## Hecho
 
@@ -45,12 +45,15 @@
 - `POST /restaurantes` en la API: da de alta el local en `CREADO`, desde Google (lee los datos con Place Details y guarda la web y el teléfono como canales) o a mano. Valida el cuerpo con zod y responde 409 `DUPLICADO` si el usuario ya tiene local o el local de Google es de otra cuenta. Ver [API propia](arquitectura/tecnica/api-propia.md).
 - Cola de trabajos y *worker* en la API: la tabla `trabajo`, las rutas internas `/trabajos/ejecutar` y `/trabajos/barrido`, y el aviso desde Supabase al insertar un trabajo y cada minuto. En producción desde el 27 de noviembre. Ver [Trabajos largos](arquitectura/tecnica/trabajos-largos.md).
 - `POST /restaurantes/{id}/analisis` en la API: crea el análisis con sus 5 pasos, lo encola para el *worker* y pone el alta en `ANALIZANDO`. `GET /restaurantes/mio` devuelve ya `analisisEnCursoId`. Los pasos del análisis se programan en el sprint 4.
+- Sprint 3 · Alta del local (hito H4), cerrado el 29 de noviembre.
+- `GET /analisis/{id}` y `POST /analisis/{id}/cancelar` en la API: el estado del análisis con sus pasos y el tiempo restante estimado con la mediana de los últimos análisis (D-19), y la cancelación, que devuelve el alta a `CREADO`.
+- Pantalla [03. Análisis](diseno/pantallas/03-analisis.md) en Android: sigue el análisis con sus cinco pasos, la barra de progreso y el tiempo restante, lo cancela con el modal M03 y, si falla, ofrece reintentar o seguir a mano. Usa `GET /analisis/{id}` y `POST /analisis/{id}/cancelar`, ya en la API. Código en [Society-Kotlin](https://github.com/Ju4nmaFd3z/Society-Kotlin).
 - Licencia: todos los derechos reservados en los tres repositorios, con el aviso en `LICENSE`. Ver la decisión [0009](decisiones/0009-licencia-de-los-repositorios.md).
 - Documentación de producto: [visión](producto/vision.md) con lo que aporta Society y cómo funciona, y [alcance del MVP](producto/alcance.md) con las prioridades de cada pantalla.
 
 ## En curso
 
-- Sprint 3 · Alta del local (hito H4), del 20 al 27 de noviembre: el alta del local de principio a fin en Android, las vistas web del alta con datos simulados, y la cola de trabajos y el *worker* en la API. Carriles: Víctor en Android, Pablo en la web y Juanma en el backend.
+- Sprint 4 · Análisis (hito H5), del 29 de noviembre al 3 de diciembre: los pasos del análisis con Gemini, la ficha editable, la pantalla 03 en la web y en Android, la 04 en Android, y los servicios tipados del panel web. Carriles: Víctor en el backend, Pablo en la web y Juanma en Android.
 
 ## Pendiente
 
