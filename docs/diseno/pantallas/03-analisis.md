@@ -34,4 +34,4 @@ Se llega desde [02. Empezamos](02-empezamos.md), [02M. Alta manual](02m-alta-man
 
 ## Implementación
 
-- Android: pantalla de cartón piedra que recibe el ID del local. Ver [Society-Kotlin](https://github.com/Ju4nmaFd3z/Society-Kotlin/blob/main/docs/pantallas.md).
+- Android: hecha en `feature/analisis`, con `AnalisisViewModel` y `AnalisisRepository`. Recibe el `analisisId` en la ruta y saca el id y el nombre del local de `GET /restaurantes/mio`. Consulta `GET /analisis/{id}` cada pocos segundos y cancela con `POST /analisis/{id}/cancelar`. Ver [Society-Kotlin](https://github.com/Ju4nmaFd3z/Society-Kotlin/blob/main/docs/pantallas.md).

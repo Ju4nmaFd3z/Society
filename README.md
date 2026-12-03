@@ -1,6 +1,6 @@
 # Society
 
-SaaS para gestionar redes sociales, marketing y publicidad de negocios de hostelería: restaurantes, bares y cafés.
+Society es una plataforma SaaS que crea y publica el contenido de redes sociales para negocios de hostelería principalmente, mediante el uso de IA.
 
 Proyecto de fin de grado (TFG) de 2º de Desarrollo de Aplicaciones Multiplataforma, curso 2026/27.
 
@@ -39,4 +39,6 @@ El trabajo del equipo se organiza en Jira y la documentación del proyecto se ce
 
 ## Licencia
 
-Pendiente de definir. Hasta entonces, todos los derechos reservados.
+Copyright (C) 2026 Juanma Fernández, Víctor Pagola y Pablo Jiménez.
+
+Todos los derechos reservados. El código y la documentación se publican solo para consulta; no se pueden copiar, modificar ni reutilizar sin autorización por escrito de los tres autores. Ver [LICENSE](LICENSE) y la decisión [0009](docs/decisiones/0009-licencia-de-los-repositorios.md).

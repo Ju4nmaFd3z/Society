@@ -18,4 +18,4 @@ Identidad visual y presencia pública de Society.
 
 Los archivos de la identidad visual y los vídeos se guardan fuera de este repositorio por su peso. Aquí solo se documentan sus criterios.
 
-El nombre, el logotipo y la mascota forman parte de la identidad de Society. Todos los derechos reservados.
+El nombre, el logotipo y la mascota forman parte de la identidad de Society. Todos los derechos reservados, como el código. Ver la decisión [0009](../decisiones/0009-licencia-de-los-repositorios.md).
