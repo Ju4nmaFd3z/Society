@@ -13,9 +13,9 @@
 | `GET /places/photo?name=&maxWidthPx=` | S02 | `{photoUri}`. Los autores vienen en `fotos[].atribuciones` de la búsqueda |
 | `POST /restaurantes` | S02, S02M | 201 · 409 `DUPLICADO`. Desde Google lee los datos con Place Details; a mano, guarda los del formulario. **Hecha** |
 | `POST /restaurantes/{id}/analisis` | S02, S02M, S03 | 202 `{analisisId}`. Crea el análisis con sus 5 pasos, lo encola como trabajo `ANALISIS` y pone el alta en `ANALIZANDO`; si ya hay uno sin terminar, devuelve ese. 404 si el local no es del usuario. **Hecha**; los pasos se programan en SOCIETY-68 y 69 |
-| `GET /analisis/{id}` · `POST /analisis/{id}/cancelar` | S03 | estado, pasos y `tiempoRestanteSeg` |
-| `GET /restaurantes/{id}/ficha` · `PATCH /restaurantes/{id}/ficha` | S04, S07 | ficha con origen por campo y `version` |
-| `GET /restaurantes/{id}/resumen-google` | S04, S05 | valoración y reseñas en vivo |
+| `GET /analisis/{id}` · `POST /analisis/{id}/cancelar` | S03 | estado, pasos y `tiempoRestanteSeg`. **Hecha** |
+| `GET /restaurantes/{id}/ficha` · `PATCH /restaurantes/{id}/ficha` | S04, S07 | ficha con origen por campo y `version`. **Hecha** |
+| `GET /restaurantes/{id}/resumen-google` | S04, S05 | valoración y reseñas en vivo. **Hecha** |
 | `GET /restaurantes/{id}/oportunidades` · `GET /oportunidades/{id}` · `PATCH /oportunidades/{id}` | S05, S11 | oportunidades |
 | `POST /campanas` · `GET /campanas` · `GET /campanas/{id}` | S11, S06, S12 | campaña + idea sugerida |
 | `GET /referencias-esteticas` · `POST /referencias-esteticas` | S05, S07 | catálogo y referencias propias |
