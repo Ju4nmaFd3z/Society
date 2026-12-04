@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Última actualización: 3 de diciembre de 2026.
+Última actualización: 4 de diciembre de 2026.
 
 ## Hecho
 
@@ -50,7 +50,7 @@
 - `GET /analisis/{id}` y `POST /analisis/{id}/cancelar` en la API: el estado del análisis con sus pasos y el tiempo restante estimado con la mediana de los últimos análisis (D-19), y la cancelación, que devuelve el alta a `CREADO`.
 - `GET` y `PATCH /restaurantes/{id}/ficha` en la API: la ficha de 04 con el origen de cada campo y su `version`, la edición de nombre, descripción, tonos y frase, y la confirmación, que deja el alta en `COMPLETADA`. `GET /restaurantes/{id}/resumen-google` da la valoración y el número de reseñas en vivo. Ver [API propia](arquitectura/tecnica/api-propia.md).
 - Acceso real en el panel web: [01A. Acceso](diseno/pantallas/01a-acceso.md) crea la cuenta e inicia sesión con la API (`/auth/registro` y `/auth/acceso`) y guarda el token en el navegador. Un interceptor lo añade a cada petición y los guards preguntan a `GET /restaurantes/mio` por el alta. La API admite CORS para el panel. Código en [Society-TypeScript](https://github.com/Ju4nmaFd3z/Society-TypeScript/tree/main/web).
-- Base de los servicios tipados del panel web: los tipos de la API salen del contrato OpenAPI, `errorInterceptor` convierte los errores en `ErrorSociety` con su código, y `AuthApi` y `RestauranteApi` separan las llamadas de los componentes. Faltan el alta y la ficha contra la API (SOCIETY-71).
+- Base de los servicios tipados del panel web: los tipos de la API salen del contrato OpenAPI, `errorInterceptor` convierte los errores en `ErrorSociety` con su código, y `AuthApi` y `RestauranteApi` separan las llamadas de los componentes (SOCIETY-71). El alta y la ficha del panel siguen con datos simulados hasta SOCIETY-99.
 - Fondos y mascota de Android como en el Figma: el grafiti de 01 y 01A, la plantilla `PantallaAlta` con la hoja de cristal para el alta, el mismo margen en todos los móviles y las mascotas sin el fondo verde. Código en [Society-Kotlin](https://github.com/Ju4nmaFd3z/Society-Kotlin).
 - Pantalla [03. Análisis](diseno/pantallas/03-analisis.md) en Android: sigue el análisis con sus cinco pasos, la barra de progreso y el tiempo restante, lo cancela con el modal M03 y, si falla, ofrece reintentar o seguir a mano. Usa `GET /analisis/{id}` y `POST /analisis/{id}/cancelar`, ya en la API. Código en [Society-Kotlin](https://github.com/Ju4nmaFd3z/Society-Kotlin).
 - Licencia: todos los derechos reservados en los tres repositorios, con el aviso en `LICENSE`. Ver la decisión [0009](decisiones/0009-licencia-de-los-repositorios.md).
@@ -58,7 +58,7 @@
 
 ## En curso
 
-- Sprint 4 · Análisis (hito H5), del 29 de noviembre al 3 de diciembre: los pasos del análisis con Gemini, la ficha editable, la pantalla 03 en la web y en Android, la 04 en Android, y los servicios tipados del panel web. Carriles: Víctor en el backend, Pablo en la web y Juanma en Android.
+- Sprint 4 · Análisis (hito H5), del 29 de noviembre al 3 de diciembre: los pasos del análisis con Gemini, la ficha editable, la pantalla 03 en la web y en Android, la 04 en Android, y los servicios tipados del panel web. Carriles: Víctor en el backend, Pablo en la web y Juanma en Android. Terminó el 3 de diciembre y falta cerrarlo en Jira. En revisión: los pasos 1 a 4 del análisis (SOCIETY-68) y el paso 5 con Gemini (SOCIETY-69). Sin empezar: la 03 en la web (SOCIETY-72) y la 04 en Android (SOCIETY-74).
 
 ## Pendiente
 
