@@ -37,4 +37,4 @@ Se llega desde [03. Análisis](03-analisis.md), o desde [13. Perfil](13-perfil.m
 
 ## Implementación
 
-- Android: pantalla de cartón piedra, ver [Society-Kotlin](https://github.com/Ju4nmaFd3z/Society-Kotlin/blob/main/docs/pantallas.md).
+- Android: hecha en `feature/asiteveinternet`, con `AsiTeVeInternetViewModel` y `FichaRepository`. Pide a la vez `GET /restaurantes/{id}/ficha` y `GET /restaurantes/{id}/resumen-google`, guarda cada cambio del modal M04 con `PATCH /restaurantes/{id}/ficha` y confirma con `confirmada: true`. «Tus colores y letras» todavía no se edita, porque la API no lo admite, y «Conectar Instagram» está desactivado hasta el sprint 7. Ver [Society-Kotlin](https://github.com/Ju4nmaFd3z/Society-Kotlin/blob/main/docs/pantallas.md).
