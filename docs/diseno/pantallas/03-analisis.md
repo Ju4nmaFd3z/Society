@@ -35,3 +35,4 @@ Se llega desde [02. Empezamos](02-empezamos.md), [02M. Alta manual](02m-alta-man
 ## Implementación
 
 - Android: hecha en `feature/analisis`, con `AnalisisViewModel` y `AnalisisRepository`. Recibe el `analisisId` en la ruta y saca el id y el nombre del local de `GET /restaurantes/mio`. Consulta `GET /analisis/{id}` cada pocos segundos y cancela con `POST /analisis/{id}/cancelar`. Ver [Society-Kotlin](https://github.com/Ju4nmaFd3z/Society-Kotlin/blob/main/docs/pantallas.md).
+- Web: hecha en `features/analisis`, con `AnalisisStore`, que consulta `GET /analisis/{id}` cada 3 segundos. Cancela con `POST /analisis/{id}/cancelar` y, si el análisis se para, «Reanudar análisis» lanza otro. Ver [Society-TypeScript](https://github.com/Ju4nmaFd3z/Society-TypeScript/blob/main/web/README.md).
