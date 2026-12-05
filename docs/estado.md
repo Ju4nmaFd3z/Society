@@ -53,12 +53,13 @@
 - Base de los servicios tipados del panel web: los tipos de la API salen del contrato OpenAPI, `errorInterceptor` convierte los errores en `ErrorSociety` con su código, y `AuthApi` y `RestauranteApi` separan las llamadas de los componentes (SOCIETY-71). El alta y la ficha del panel siguen con datos simulados hasta SOCIETY-99.
 - Fondos y mascota de Android como en el Figma: el grafiti de 01 y 01A, la plantilla `PantallaAlta` con la hoja de cristal para el alta, el mismo margen en todos los móviles y las mascotas sin el fondo verde. Código en [Society-Kotlin](https://github.com/Ju4nmaFd3z/Society-Kotlin).
 - Pantalla [03. Análisis](diseno/pantallas/03-analisis.md) en Android: sigue el análisis con sus cinco pasos, la barra de progreso y el tiempo restante, lo cancela con el modal M03 y, si falla, ofrece reintentar o seguir a mano. Usa `GET /analisis/{id}` y `POST /analisis/{id}/cancelar`, ya en la API. Código en [Society-Kotlin](https://github.com/Ju4nmaFd3z/Society-Kotlin).
+- Pantalla [04. Así te ve internet](diseno/pantallas/04-asi-te-ve-internet.md) en Android: la ficha del local con el origen de cada bloque, la valoración de Google en vivo, la edición de nombre, descripción, tonos y frase con el modal M04 y la confirmación, que termina el alta y lleva a 05 vaciando la pila. Usa `GET` y `PATCH /restaurantes/{id}/ficha` y `GET /restaurantes/{id}/resumen-google`. Código en [Society-Kotlin](https://github.com/Ju4nmaFd3z/Society-Kotlin).
 - Licencia: todos los derechos reservados en los tres repositorios, con el aviso en `LICENSE`. Ver la decisión [0009](decisiones/0009-licencia-de-los-repositorios.md).
 - Documentación de producto: [visión](producto/vision.md) con lo que aporta Society y cómo funciona, y [alcance del MVP](producto/alcance.md) con las prioridades de cada pantalla.
 
 ## En curso
 
-- Sprint 4 · Análisis (hito H5), del 29 de noviembre al 3 de diciembre: los pasos del análisis con Gemini, la ficha editable, la pantalla 03 en la web y en Android, la 04 en Android, y los servicios tipados del panel web. Carriles: Víctor en el backend, Pablo en la web y Juanma en Android. Terminó el 3 de diciembre y falta cerrarlo en Jira. En revisión: los pasos 1 a 4 del análisis (SOCIETY-68) y el paso 5 con Gemini (SOCIETY-69). Sin empezar: la 03 en la web (SOCIETY-72) y la 04 en Android (SOCIETY-74).
+- Sprint 4 · Análisis (hito H5), del 29 de noviembre al 3 de diciembre: los pasos del análisis con Gemini, la ficha editable, la pantalla 03 en la web y en Android, la 04 en Android, y los servicios tipados del panel web. Carriles: Víctor en el backend, Pablo en la web y Juanma en Android. Terminó el 3 de diciembre y falta cerrarlo en Jira. Hechos: los pasos 1 a 4 del análisis (SOCIETY-68) y la 04 en Android (SOCIETY-74). En revisión: el paso 5 con Gemini (SOCIETY-69) y la 03 en la web con el panel ya conectado a la API (SOCIETY-72 y SOCIETY-99).
 
 ## Pendiente
 
