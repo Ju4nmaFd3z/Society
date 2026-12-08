@@ -61,7 +61,7 @@
 
 ## En curso
 
-- Sprint 5 · Home y crear (hito H6), del 6 al 9 de diciembre: el contrato REST completo, los endpoints de oportunidades, referencias y recursos, la app de Meta, `POST /piezas`, la Home y el asistente de contenido en Android, y las vistas web S05 a S07. Hecho: el contrato completo (SOCIETY-76). En curso: `POST /piezas` (SOCIETY-78).
+- Sprint 5 · Home y crear (hito H6), del 6 al 9 de diciembre: el contrato REST completo, los endpoints de oportunidades, referencias y recursos, la app de Meta, `POST /piezas`, la Home y el asistente de contenido en Android, y las vistas web S05 a S07. Hechos: el contrato completo (SOCIETY-76) y `POST /piezas` con `POST /piezas/{id}/generar` (SOCIETY-78). En curso: la Home en Android (SOCIETY-80) y las vistas web S05 a S07 (SOCIETY-82).
 
 ## Pendiente
 

@@ -24,8 +24,8 @@ El contrato (v1.0.0) tiene todas las rutas de esta tabla, con sus parámetros, c
 | `GET /referencias-esteticas` · `POST /referencias-esteticas` | S05, S07 | catálogo del equipo y referencias propias, con URL firmadas de 1 h |
 | `POST /recursos/subida` | S07, S08 | `{urlSubida, storagePath, caducaEn}` (URL firmada de 10 min) |
 | `GET /recursos` · `POST /recursos` | S08 | fotos del local. Si el `sha256` ya existe, el POST devuelve 200 con la que había |
-| `POST /piezas` · `GET /piezas` · `GET /piezas/{id}` · `PATCH /piezas/{id}` | S05, S08, S09, S09P, S15 | pieza con diapositivas y `tiempoRestanteSeg`. El PATCH guarda pie, hashtags y texto alternativo y aprueba la pieza |
-| `POST /piezas/{id}/generar` | S08, S09 | 202 · 429 (40 imágenes al día) |
+| `POST /piezas` · `GET /piezas` · `GET /piezas/{id}` · `PATCH /piezas/{id}` | S05, S08, S09, S09P, S15 | `POST`: 201 `{id, estado}`, **hecha**. Pieza con diapositivas y `tiempoRestanteSeg`. El PATCH guarda pie, hashtags y texto alternativo y aprueba la pieza |
+| `POST /piezas/{id}/generar` | S08 | 202 `{id, estado}` · 409 si ya se generó · 429 (40 imágenes en 24 horas). **Hecha** |
 | `POST /piezas/{id}/diapositivas/{n}/regenerar` | S09 | 202 · 429 (3 cambios por diapositiva o 40 imágenes al día) |
 | `POST /piezas/{id}/publicar-instagram` · `POST /piezas/{id}/marcar-publicada` | S09P | 202 · 409 `INSTAGRAM_NO_CONECTADO` o `INSTAGRAM_CADUCADO` · 200 al marcarla publicada a mano |
 | `POST /instagram/conexiones` · `GET /instagram/callback` · `GET /instagram/cuenta` · `DELETE /instagram/cuenta` | S04, S09P, S13 | URL de autorización · redirección a la app o al panel · estado de la cuenta, sin el token · 204 |
@@ -34,7 +34,7 @@ El contrato (v1.0.0) tiene todas las rutas de esta tabla, con sus parámetros, c
 
 **Sesión:** el `accessToken` dura 1 h. Cuando caduca, el cliente llama a `/auth/refresco` con el `refreshToken` y recibe dos tokens nuevos; el usado deja de valer. Si el refresco da 401, el cliente vuelve a S01A.
 
-**Listados** (`GET /piezas`, `GET /recursos`, `GET /campanas`): búsqueda, filtros, orden y paginación en el backend con Prisma. Todos llevan `restauranteId` y responden `{datos[], total, pagina, tamano}`, con `tamano` de 1 a 50 (20 por defecto). Ejemplo: `GET /piezas?restauranteId=&q=&estado=&formato=&campanaId=&orden=creada_desc&pagina=1&tamano=20`. La Home pide `tamano=5` y el calendario [P1] filtra con `desde` y `hasta`.
+**Listados** (`GET /piezas`, `GET /recursos`, `GET /campanas`): búsqueda, filtros, orden y paginación en el backend con Prisma. Responden `{datos[], total, pagina, tamano}`, con `tamano` de 1 a 50 (20 por defecto). No piden `restauranteId`: cada usuario tiene un solo local (D-13) y la API lo saca del token, igual que en `POST /piezas`. Ejemplo: `GET /piezas?q=&estado=&formato=&campanaId=&orden=creada_desc&pagina=1&tamano=20`. La Home pide `tamano=5` y el calendario [P1] filtra con `desde` y `hasta`.
 
 **Transacciones** (`prisma.$transaction`): crear una pieza con sus fotos y su trabajo, y pasar una pieza a PUBLICANDO con su trabajo.
 
