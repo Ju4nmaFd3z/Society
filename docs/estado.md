@@ -55,13 +55,13 @@
 - Pantalla [03. Análisis](diseno/pantallas/03-analisis.md) en Android: sigue el análisis con sus cinco pasos, la barra de progreso y el tiempo restante, lo cancela con el modal M03 y, si falla, ofrece reintentar o seguir a mano. Usa `GET /analisis/{id}` y `POST /analisis/{id}/cancelar`, ya en la API. Código en [Society-Kotlin](https://github.com/Ju4nmaFd3z/Society-Kotlin).
 - Pantalla [04. Así te ve internet](diseno/pantallas/04-asi-te-ve-internet.md) en Android: la ficha del local con el origen de cada bloque, la valoración de Google en vivo, la edición de nombre, descripción, tonos y frase con el modal M04 y la confirmación, que termina el alta y lleva a 05 vaciando la pila. Usa `GET` y `PATCH /restaurantes/{id}/ficha` y `GET /restaurantes/{id}/resumen-google`. Código en [Society-Kotlin](https://github.com/Ju4nmaFd3z/Society-Kotlin).
 - Alta real y pantalla [03. Análisis](diseno/pantallas/03-analisis.md) en el panel web: busca y crea el local con la API, lanza el análisis y lo sigue con `GET /analisis/{id}` cada 3 segundos, con los pasos, el progreso, el tiempo restante, la cancelación y «Reanudar análisis». Al terminar va a `/ficha`, que en el panel sigue simulada. Código en [Society-TypeScript](https://github.com/Ju4nmaFd3z/Society-TypeScript/tree/main/web).
-- Sprint 4 · Análisis (hito H5), cerrado el 6 de diciembre con todas sus tareas hechas. El paso 5 con Gemini (SOCIETY-69) está en la PR #36 de Society-TypeScript, pendiente de fusionar.
+- Sprint 4 · Análisis (hito H5), cerrado el 6 de diciembre con todas sus tareas hechas. El paso 5 con Gemini (SOCIETY-69) se fusionó el 9 de diciembre (PR #36 de Society-TypeScript).
 - Licencia: todos los derechos reservados en los tres repositorios, con el aviso en `LICENSE`. Ver la decisión [0009](decisiones/0009-licencia-de-los-repositorios.md).
 - Documentación de producto: [visión](producto/vision.md) con lo que aporta Society y cómo funciona, y [alcance del MVP](producto/alcance.md) con las prioridades de cada pantalla.
 
 ## En curso
 
-- Sprint 5 · Home y crear (hito H6), del 6 al 9 de diciembre: el contrato REST completo, los endpoints de oportunidades, referencias y recursos, la app de Meta, `POST /piezas`, la Home y el asistente de contenido en Android, y las vistas web S05 a S07. Hechos: el contrato completo (SOCIETY-76) y `POST /piezas` con `POST /piezas/{id}/generar` (SOCIETY-78). En curso: la Home en Android (SOCIETY-80) y las vistas web S05 a S07 (SOCIETY-82).
+- Sprint 5 · Home y crear (hito H6), del 6 al 9 de diciembre: el contrato REST completo, los endpoints de oportunidades, referencias y recursos, la app de Meta, `POST /piezas`, la Home y el asistente de contenido en Android, y las vistas web S05 a S07. Hechos: el contrato completo (SOCIETY-76), `POST /piezas` con `POST /piezas/{id}/generar` (SOCIETY-78) y las rutas de oportunidades, referencias estéticas y recursos con la subida firmada a Storage (SOCIETY-77). En curso: la Home en Android (SOCIETY-80) y las vistas web S05 a S07 (SOCIETY-82).
 
 ## Pendiente
 
