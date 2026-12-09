@@ -9,7 +9,7 @@
 | `ficha_marca` | Identidad del local: descripción, tonos, colores, letras, rasgos únicos; origen por campo y versión |
 | `oportunidad` · `campana` | Propuestas de campaña con señales, fuente y confianza; campañas creadas |
 | `pieza` · `diapositiva` · `pieza_recurso` | Carruseles e historias, sus diapositivas, cambios usados y estado de publicación |
-| `recurso` · `referencia_estetica` | Fotos (reales y generadas) y referencias de estilo |
+| `recurso` · `referencia_estetica` | Fotos (reales y generadas) y referencias de estilo. Cada fila guarda la ruta del archivo en Storage (buckets privados `recursos` y `referencias`); las del catálogo del equipo no tienen local. `recurso` guarda además las medidas, el peso y el `sha256`, único por local |
 | `cuenta_social` · `oauth_estado` | Cuenta de Instagram conectada (token cifrado) y estado de la conexión OAuth |
 | `trabajo` · `trabajo_generacion` | Cola de trabajos (tipo, estado, fase, intentos) y registro de cada llamada a la IA |
 

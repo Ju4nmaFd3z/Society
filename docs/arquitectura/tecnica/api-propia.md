@@ -19,11 +19,11 @@ El contrato (v1.0.0) tiene todas las rutas de esta tabla, con sus parámetros, c
 | `GET /analisis/{id}` · `POST /analisis/{id}/cancelar` | S03 | estado, pasos y `tiempoRestanteSeg`. **Hecha** |
 | `GET /restaurantes/{id}/ficha` · `PATCH /restaurantes/{id}/ficha` | S04, S07 | ficha con origen por campo y `version`. **Hecha** |
 | `GET /restaurantes/{id}/resumen-google` | S04, S05 | valoración y reseñas en vivo. **Hecha** |
-| `GET /restaurantes/{id}/oportunidades?estado=` · `GET /oportunidades/{id}` · `PATCH /oportunidades/{id}` | S05, S11 | oportunidades con señales, fuente y confianza. El PATCH solo admite `GUARDADA` o `DESCARTADA` |
+| `GET /restaurantes/{id}/oportunidades?estado=` · `GET /oportunidades/{id}` · `PATCH /oportunidades/{id}` | S05, S11 | oportunidades con señales, fuente y confianza; por defecto las `NUEVA` y `GUARDADA`. El PATCH solo admite `GUARDADA` o `DESCARTADA`, y da 409 si ya es `CONVERTIDA`. **Hecha** |
 | `POST /campanas` · `GET /campanas` · `GET /campanas/{id}` | S11, S06, S12 | campaña + idea sugerida. Desde una oportunidad, 201; a medida [P1], 202 con el trabajo `PLAN_CAMPANA` |
-| `GET /referencias-esteticas` · `POST /referencias-esteticas` | S05, S07 | catálogo del equipo y referencias propias, con URL firmadas de 1 h |
-| `POST /recursos/subida` | S07, S08 | `{urlSubida, storagePath, caducaEn}` (URL firmada de 10 min) |
-| `GET /recursos` · `POST /recursos` | S08 | fotos del local. Si el `sha256` ya existe, el POST devuelve 200 con la que había |
+| `GET /referencias-esteticas` · `POST /referencias-esteticas` | S05, S07 | primero las referencias propias y después el catálogo del equipo, con URL firmadas de 1 h. **Hecha** |
+| `POST /recursos/subida` | S07, S08 | `{urlSubida, storagePath, caducaEn}`: URL firmada de 2 h (Supabase no deja cambiarlo) a la carpeta del usuario, `{userId}/{uuid}.jpg`. **Hecha** |
+| `GET /recursos` · `POST /recursos` | S08 | fotos del local. Si el `sha256` ya existe, el POST borra la copia y devuelve 200 con la que había. **Hecha** |
 | `POST /piezas` · `GET /piezas` · `GET /piezas/{id}` · `PATCH /piezas/{id}` | S05, S08, S09, S09P, S15 | `POST`: 201 `{id, estado}`, **hecha**. Pieza con diapositivas y `tiempoRestanteSeg`. El PATCH guarda pie, hashtags y texto alternativo y aprueba la pieza |
 | `POST /piezas/{id}/generar` | S08 | 202 `{id, estado}` · 409 si ya se generó · 429 (40 imágenes en 24 horas). **Hecha** |
 | `POST /piezas/{id}/diapositivas/{n}/regenerar` | S09 | 202 · 429 (3 cambios por diapositiva o 40 imágenes al día) |
