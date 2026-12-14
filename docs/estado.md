@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Última actualización: 4 de diciembre de 2026.
+Última actualización: 12 de diciembre de 2026.
 
 ## Hecho
 
@@ -57,15 +57,19 @@
 - Alta real y pantalla [03. Análisis](diseno/pantallas/03-analisis.md) en el panel web: busca y crea el local con la API, lanza el análisis y lo sigue con `GET /analisis/{id}` cada 3 segundos, con los pasos, el progreso, el tiempo restante, la cancelación y «Reanudar análisis». Al terminar va a `/ficha`, que en el panel sigue simulada. Código en [Society-TypeScript](https://github.com/Ju4nmaFd3z/Society-TypeScript/tree/main/web).
 - Sprint 4 · Análisis (hito H5), cerrado el 6 de diciembre con todas sus tareas hechas. El paso 5 con Gemini (SOCIETY-69) se fusionó el 9 de diciembre (PR #36 de Society-TypeScript).
 - App de Meta «Society» creada con el inicio de sesión unificado de Instagram (Meta ya no permite *Instagram Login* en apps nuevas), su portfolio empresarial, los permisos para leer la cuenta y publicar, la URL de vuelta a la API y la cuenta de pruebas [@boqueron.dorado.demo](https://www.instagram.com/boqueron.dorado.demo/) como *tester*. Sus datos están en las variables de Vercel. Ver [App de Meta](arquitectura/tecnica/secretos-y-despliegue.md#app-de-meta).
+- Pantallas [05. Home](diseno/pantallas/05-home.md), 06. Idea y 07. Estética en Android, con un ViewModel compartido y el selector de fotos (SOCIETY-80 y 81). La Home y las fotos todavía leen datos de ejemplo: las rutas de la API ya existen. Código en [Society-Kotlin](https://github.com/Ju4nmaFd3z/Society-Kotlin).
+- Vistas web S05 Resumen, S06 Idea y S07 Estética con la API real, y `GET /piezas` en la API con las piezas recientes del local (SOCIETY-82). Código en [Society-TypeScript](https://github.com/Ju4nmaFd3z/Society-TypeScript/tree/main/web).
+- Sprint 5 · Home y crear (hito H6), cerrado el 11 de diciembre con todas sus tareas hechas.
+- Modelo de datos completo con Prisma (hito H7): las 17 tablas, sus relaciones y los estados como `enum`, y el seed con el local ficticio de la demo y el catálogo de referencias. Ver [Datos](arquitectura/tecnica/datos.md).
 - Licencia: todos los derechos reservados en los tres repositorios, con el aviso en `LICENSE`. Ver la decisión [0009](decisiones/0009-licencia-de-los-repositorios.md).
 - Documentación de producto: [visión](producto/vision.md) con lo que aporta Society y cómo funciona, y [alcance del MVP](producto/alcance.md) con las prioridades de cada pantalla.
 
 ## En curso
 
-- Sprint 5 · Home y crear (hito H6), del 6 al 9 de diciembre: el contrato REST completo, los endpoints de oportunidades, referencias y recursos, la app de Meta, `POST /piezas`, la Home y el asistente de contenido en Android, y las vistas web S05 a S07. Hechos: el contrato completo (SOCIETY-76), `POST /piezas` con `POST /piezas/{id}/generar` (SOCIETY-78), las rutas de oportunidades, referencias estéticas y recursos con la subida firmada a Storage (SOCIETY-77) y la app de Meta con la cuenta de pruebas (SOCIETY-79). En curso: la Home en Android (SOCIETY-80) y las vistas web S05 a S07 (SOCIETY-82).
+- Sprint 6 · Generación (hito H7), del 11 al 16 de diciembre: el modelo Prisma completo con el seed, el plan de cada pieza con Gemini, las imágenes con Higgsfield, las fotos en Android y el contenido creado en Android y en la web. Hecho: el modelo completo con el seed (SOCIETY-85). En curso: las fotos del local en Android (SOCIETY-88) y el validador global del panel web (SOCIETY-169).
 
 ## Pendiente
 
-- Completar el modelo de datos con Prisma (el resto de tablas) y el seed con el local ficticio de la demo.
+- Adaptar el contrato y [API externas](arquitectura/tecnica/apis-externas.md) al inicio de sesión unificado de Meta antes de programar la conexión con Instagram (SOCIETY-92).
 - Confirmar en equipo dos decisiones de datos: un restaurante por usuario (D-13) y que `perfil_usuario` lo cree la API al registrarse (el registro ya lo hace así).
 - Cerrar en la API (`POST /auth/registro`) el registro de cuentas nuevas. En Supabase ya está cerrado desde el 16 de noviembre. Ver [Supabase Auth](arquitectura/tecnica/secretos-y-despliegue.md#supabase-auth).
