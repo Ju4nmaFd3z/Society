@@ -14,7 +14,7 @@ Ninguna función espera dentro de su ejecución: los trabajos largos se dividen 
 | Trabajo | Qué hace | Fases |
 |---|---|---|
 | `ANALISIS` | Google Places · web del local · Instagram (P1) · colores y letras · ficha y oportunidades con Gemini. Lo encola `POST /restaurantes/{id}/analisis`; al terminar, el análisis queda `COMPLETADO` o `PARCIAL` y el alta en `PENDIENTE_CONFIRMAR`. Hoy los pasos se omiten: llegan con SOCIETY-68 y 69 | Una por paso (5) |
-| `PLAN_PIEZA` | Gemini crea el plan: diapositivas, textos, prompt por imagen, pie, hashtags, texto alternativo | 1 |
+| `PLAN_PIEZA` | Gemini crea el plan: diapositivas, textos, prompt por imagen, pie, hashtags, texto alternativo. Lo encola `POST /piezas/{id}/generar`; guarda el plan y encola un `IMAGEN_DIAPOSITIVA` por diapositiva. Si falla tras los reintentos, la pieza queda en `ERROR` | 1 |
 | `IMAGEN_DIAPOSITIVA` | Imagen de cada diapositiva con Higgsfield a partir de la foto real; JPEG 1080×1350 (carrusel) o 1080×1920 (historia) | Enviar → esperar el *webhook* → guardar |
 | `PUBLICAR_INSTAGRAM` | Carrusel o historia en la cuenta conectada | Crear contenedores → esperar procesado → publicar |
 | `RENOVAR_TOKENS_IG` | Renueva los tokens que caducan en menos de 10 días | 1 |

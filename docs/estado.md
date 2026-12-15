@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-Última actualización: 12 de diciembre de 2026.
+Última actualización: 15 de diciembre de 2026.
 
 ## Hecho
 
@@ -66,7 +66,7 @@
 
 ## En curso
 
-- Sprint 6 · Generación (hito H7), del 11 al 16 de diciembre: el modelo Prisma completo con el seed, el plan de cada pieza con Gemini, las imágenes con Higgsfield, las fotos en Android y el contenido creado en Android y en la web. Hecho: el modelo completo con el seed (SOCIETY-85). En curso: las fotos del local en Android (SOCIETY-88) y el validador global del panel web (SOCIETY-169).
+- Sprint 6 · Generación (hito H7), del 11 al 16 de diciembre: el modelo Prisma completo con el seed, el plan de cada pieza con Gemini, las imágenes con Nano Banana 3, las fotos en Android y el contenido creado en Android y en la web. Hecho: el modelo completo con el seed (SOCIETY-85), las fotos del local en Android (SOCIETY-88) y el validador global del panel web (SOCIETY-169). En revisión: S09 en Android (SOCIETY-89) y las vistas web (SOCIETY-90). En curso: Credential Manager en Android (SOCIETY-164) y el trabajo `PLAN_PIEZA`, que escribe con Gemini los textos de cada diapositiva, el pie, los hashtags y el texto alternativo y encola una imagen por diapositiva (SOCIETY-86). Por hacer: las imágenes con Nano Banana 3 en Google AI Studio (SOCIETY-87).
 
 ## Pendiente
 
