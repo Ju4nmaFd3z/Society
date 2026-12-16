@@ -38,7 +38,7 @@ El contrato (v1.0.0) tiene todas las rutas de esta tabla, con sus parámetros, c
 
 **Transacciones** (`prisma.$transaction`): crear una pieza con sus fotos y su trabajo, y pasar una pieza a PUBLICANDO con su trabajo.
 
-Rutas internas (las llaman Supabase o Higgsfield, nunca los clientes): `POST /trabajos/ejecutar`, `POST /trabajos/barrido`, `POST /webhooks/higgsfield`.
+Rutas internas (las llama Supabase, nunca los clientes): `POST /trabajos/ejecutar` y `POST /trabajos/barrido`.
 
 ## Errores
 
@@ -56,7 +56,7 @@ Todas las respuestas de error tienen el formato `{"error": {"code", "message", "
 | `INSTAGRAM_CADUCADO` | 409 | El token de Instagram caducó o se revocó: hay que volver a conectar |
 | `LIMITE_ALCANZADO` | 429 | Demasiadas peticiones o límite de cambios o imágenes |
 | `MODERACION` | 422 | La IA ha bloqueado el contenido |
-| `PROVEEDOR_NO_DISPONIBLE` | 503 | Google, Gemini, Higgsfield o Instagram no responden (`retryable: true`) |
+| `PROVEEDOR_NO_DISPONIBLE` | 503 | Google, Gemini (también Nano Banana 3) o Instagram no responden (`retryable: true`) |
 | `INTERNO` | 500 | Error inesperado de la API; no se dan detalles al cliente |
 
 En el código, cualquier capa lanza `new ErrorApi(status, code, mensaje)` y un único *middleware* de errores construye la respuesta.

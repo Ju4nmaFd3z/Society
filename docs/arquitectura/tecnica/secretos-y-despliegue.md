@@ -7,8 +7,7 @@
 | `DATABASE_URL` y `DIRECT_URL` (ver [Datos](datos.md#dos-conexiones-a-la-base-de-datos)) | Variables de Vercel de la API y `.env` local |
 | `SUPABASE_URL` (solo `https://<proyecto>.supabase.co`) y `SUPABASE_SECRET_KEY` | API |
 | `GOOGLE_PLACES_API_KEY` (restringida a Places API (New) y con cuota diaria) | API |
-| `GEMINI_API_KEY` | API (worker) |
-| `HF_API_KEY_ID`, `HF_API_KEY_SECRET` y secreto del *webhook* de Higgsfield | API (worker) |
+| `GEMINI_API_KEY` (texto e imágenes; el modelo de imagen, opcional, en `GEMINI_IMAGEN_MODELO`) | API (worker) |
 | `IG_APP_ID`, `IG_APP_SECRET`, `IG_CONFIG_ID` e `IG_REDIRECT_URI` (ver [App de Meta](#app-de-meta)) | API |
 | `IG_TOKEN_KEY` (cifrado AES-256-GCM de los tokens de Instagram, SOCIETY-92) | API |
 | `TRABAJOS_SECRETO` (Supabase → `/trabajos`) | Vault de Supabase y variables de Vercel |

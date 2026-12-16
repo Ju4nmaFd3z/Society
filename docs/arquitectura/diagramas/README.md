@@ -22,7 +22,7 @@ Los diagramas citan decisiones con un identificador D-xx. Estas son las que apar
 | D-04 | Acceso con email y contraseña, sin confirmación de email en la demo |
 | D-05 | Google Places solo desde el backend |
 | D-06 | Se guardan los datos básicos del local confirmados por el dueño; valoración, reseñas y fotos, en vivo |
-| D-07 | Imágenes con Nano Banana Pro en Higgsfield (comprobar que está en la API) |
+| D-07 | ~~Imágenes con Nano Banana Pro en Higgsfield~~. Sustituida por D-39 |
 | D-08 | Texto y visión con Gemini (`gemini-3.8-flash`), capa gratuita |
 | D-09 | Instagram conectado con Instagram Login y publicación automática |
 | D-11 | Sin cifras sin fuente en la Home (fuera «10 % menos de clientes») |
@@ -43,6 +43,7 @@ Los diagramas citan decisiones con un identificador D-xx. Estas son las que apar
 | D-32 | Máximo 40 imágenes generadas al día por local |
 | D-33 | Historias publicadas por la API (a comprobar con la cuenta de pruebas) |
 | D-35 | Plantilla sin IA como respaldo de las imágenes |
-| D-36 | Supabase activa el worker de Vercel (webhook, `pg_cron` y *webhook* de Higgsfield) |
+| D-36 | Supabase activa el worker de Vercel (webhook y `pg_cron`). El *webhook* de Higgsfield ya no hace falta (D-39) |
 | D-37 | Demo con un local ficticio e imágenes del equipo |
 | D-38 | Backend con Express y Prisma en Vercel; los clientes solo hablan con la API, también para la sesión; fotos por URL firmada. Ver la decisión [0003](../../decisiones/0003-backend-unico-node.md) |
+| D-39 | Imágenes con Nano Banana 3 en la API de Gemini (Google AI Studio), con la misma clave; sustituye a D-07 y responde sin *webhook* |
