@@ -13,7 +13,7 @@
 | **Panel web** | Angular (componentes *standalone* y *signals*), RxJS, `HttpClient` con interceptores, **Tailwind CSS**, Angular CDK; alojado en **Vercel** | Cliente de escritorio | Gratuito |
 | **Contrato de la API** | OpenAPI 3.1 (`contrato/openapi.yaml`) | Una sola definición para Android y Angular | — |
 
-**Presupuesto:** 0 € en servicios, salvo el saldo de Higgsfield, que paga el equipo. Todo es para pruebas del equipo. La demo usa un **local ficticio** con imágenes propias.
+**Presupuesto:** 0 € en servicios, salvo lo que cueste generar imágenes con Nano Banana 3, que paga el equipo. Todo es para pruebas del equipo. La demo usa un **local ficticio** con imágenes propias.
 
 ## Repositorios
 

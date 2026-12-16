@@ -27,4 +27,4 @@ La fuente de estas prioridades es el [flujo de navegación](../diseno/flujo-de-n
 - La Home no muestra cifras sin fuente (D-11).
 - Sin notificaciones push en el MVP.
 - La demo usa un local ficticio con imágenes del equipo (D-37).
-- Presupuesto de 0 € en servicios, salvo el saldo de Higgsfield, que paga el equipo. Ver [Servicios](../arquitectura/tecnica/servicios.md).
+- Presupuesto de 0 € en servicios, salvo lo que cueste generar imágenes con Nano Banana 3, que paga el equipo. Ver [Servicios](../arquitectura/tecnica/servicios.md).

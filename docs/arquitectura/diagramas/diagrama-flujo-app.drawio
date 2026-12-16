@@ -1470,7 +1470,7 @@
         <mxCell id="p3_gimg" value="2 · Imagen de cada diapositiva con foto real + referencia" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
           <mxGeometry x="1440" y="1790" width="260" height="70" as="geometry" />
         </mxCell>
-        <mxCell id="p3_img9" value="Higgsfield · Nano Banana Pro (D-07) · respaldo: plantilla (D-35)" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;size=16;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+        <mxCell id="p3_img9" value="Nano Banana 3 en la API de Gemini (D-39) · respaldo: plantilla (D-35)" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;size=16;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
           <mxGeometry x="1735" y="1785" width="290" height="80" as="geometry" />
         </mxCell>
         <mxCell id="p3_d_img" value="¿Imagen OK?" style="rhombus;whiteSpace=wrap;html=1;fontSize=12;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
@@ -2119,7 +2119,7 @@
         <mxCell id="p4_title" value="Pág. 4 · Arquitectura del TFG: app Android y panel web Angular ↔ backend compartido ↔ datos ↔ servicios externos" style="text;html=1;whiteSpace=wrap;fontSize=24;fontStyle=1;align=left;verticalAlign=top;" vertex="1" parent="1">
           <mxGeometry x="40" y="12" width="2400" height="36" as="geometry" />
         </mxCell>
-        <mxCell id="p4_sub" value="Cada fila es una funcionalidad y se lee de izquierda a derecha. Los dos clientes llaman a la misma API (Express + Prisma en Vercel, D-38) y tienen las mismas funciones (D-23). Lo lento lo hace el worker (rutas internas /trabajos de la misma API), al que Supabase avisa cuando hay trabajos en la tabla «trabajo» (D-36). Gratis salvo el saldo de Higgsfield." style="text;html=1;whiteSpace=wrap;fontSize=13;align=left;verticalAlign=top;fontColor=#333333;" vertex="1" parent="1">
+        <mxCell id="p4_sub" value="Cada fila es una funcionalidad y se lee de izquierda a derecha. Los dos clientes llaman a la misma API (Express + Prisma en Vercel, D-38) y tienen las mismas funciones (D-23). Lo lento lo hace el worker (rutas internas /trabajos de la misma API), al que Supabase avisa cuando hay trabajos en la tabla «trabajo» (D-36). Gratis salvo las imágenes de Nano Banana 3." style="text;html=1;whiteSpace=wrap;fontSize=13;align=left;verticalAlign=top;fontColor=#333333;" vertex="1" parent="1">
           <mxGeometry x="40" y="58" width="2450" height="40" as="geometry" />
         </mxCell>
         <mxCell id="p4_apA" value="POST /auth/registro · /auth/acceso · /auth/refresco · /auth/salir · GET /perfil" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
@@ -2185,13 +2185,13 @@
         <mxCell id="p4_stD" value="Storage (buckets privados)" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=8;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;" vertex="1" parent="1">
           <mxGeometry x="1150" y="880" width="250" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="p4_wkD" value="PLAN_PIEZA · IMAGEN_DIAPOSITIVA&lt;br&gt;(webhook de Higgsfield; sharp → JPEG)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+        <mxCell id="p4_wkD" value="PLAN_PIEZA · IMAGEN_DIAPOSITIVA&lt;br&gt;(Nano Banana 3; sharp → JPEG)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
           <mxGeometry x="1490" y="740" width="270" height="120" as="geometry" />
         </mxCell>
         <mxCell id="p4_exD1" value="Gemini API (plan del carrusel)" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;size=16;whiteSpace=wrap;html=1;fontSize=12;fillColor=#fad9d5;strokeColor=#ae4132;" vertex="1" parent="1">
           <mxGeometry x="1880" y="740" width="320" height="50" as="geometry" />
         </mxCell>
-        <mxCell id="p4_exD2" value="Higgsfield · Nano Banana Pro (D-07)&lt;br&gt;respaldo: plantilla con sharp (D-35)" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;size=16;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+        <mxCell id="p4_exD2" value="Nano Banana 3 en la API de Gemini (D-39)&lt;br&gt;respaldo: plantilla con sharp (D-35)" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;size=16;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
           <mxGeometry x="1880" y="805" width="320" height="60" as="geometry" />
         </mxCell>
         <mxCell id="p4_apE" value="GET /oportunidades · PATCH /oportunidades/{id} · POST/GET /campanas" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
@@ -2263,7 +2263,7 @@
         <mxCell id="p4_b2" value="Worker (Vercel): reclamar_trabajo() con SKIP LOCKED → EN_CURSO" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
           <mxGeometry x="620" y="1730" width="260" height="70" as="geometry" />
         </mxCell>
-        <mxCell id="p4_b3" value="Ejecuta una fase corta (Gemini · Higgsfield · Instagram) y guarda el progreso" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+        <mxCell id="p4_b3" value="Ejecuta una fase corta (Gemini · Nano Banana 3 · Instagram) y guarda el progreso" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
           <mxGeometry x="930" y="1730" width="270" height="70" as="geometry" />
         </mxCell>
         <mxCell id="p4_dB" value="¿Ha ido bien?" style="rhombus;whiteSpace=wrap;html=1;fontSize=12;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
@@ -2284,7 +2284,7 @@
         <mxCell id="p4_b7" value="Clientes: GET /{id} cada 3 s hasta un estado terminal" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
           <mxGeometry x="320" y="1875" width="250" height="70" as="geometry" />
         </mxCell>
-        <mxCell id="p4_noteB" value="Cola = tabla de Postgres (D-28). Vercel Hobby no tiene procesos siempre encendidos (máx. 300 s): un Database Webhook de Supabase avisa al worker en cada INSERT, pg_cron hace un barrido cada minuto y Higgsfield avisa con su webhook al terminar una imagen. Las esperas se guardan como fase (D-36). Idempotency-Key: reintentar no cobra dos veces." style="shape=note;size=14;whiteSpace=wrap;html=1;fontSize=12;fillColor=#fff9c4;strokeColor=#c9b458;align=left;spacingLeft=8;spacingRight=6;fontSize=11;" vertex="1" parent="1">
+        <mxCell id="p4_noteB" value="Cola = tabla de Postgres (D-28). Vercel Hobby no tiene procesos siempre encendidos (máx. 300 s): un Database Webhook de Supabase avisa al worker en cada INSERT, pg_cron hace un barrido cada minuto (reintentos y trabajos colgados). Las esperas se guardan como fase (D-36). idempotency_key: el mismo trabajo no se encola dos veces." style="shape=note;size=14;whiteSpace=wrap;html=1;fontSize=12;fillColor=#fff9c4;strokeColor=#c9b458;align=left;spacingLeft=8;spacingRight=6;fontSize=11;" vertex="1" parent="1">
           <mxGeometry x="1770" y="1700" width="760" height="150" as="geometry" />
         </mxCell>
         <mxCell id="p4_c0" value="C · Errores" style="ellipse;whiteSpace=wrap;html=1;fontSize=12;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" vertex="1" parent="1">
@@ -2863,7 +2863,7 @@
         <mxCell id="p5_r9der" value="regeneraciones usadas por diapositiva (máx. 3)" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;size=16;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fillColor=#f5f5f5;strokeColor=#888888;dashed=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="1655" width="300" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="p5_r9api" value="Higgsfield (respaldo: plantilla) → imagen por diapositiva" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;size=16;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+        <mxCell id="p5_r9api" value="Nano Banana 3 (respaldo: plantilla) → imagen por diapositiva" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;size=16;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
           <mxGeometry x="1150" y="1580" width="340" height="60" as="geometry" />
         </mxCell>
         <mxCell id="p5_r9ia" value="plan del carrusel, texto sobre imagen, prompt" style="shape=parallelogram;perimeter=parallelogramPerimeter;fixedSize=1;size=16;whiteSpace=wrap;html=1;fontSize=12;fillColor=#f5f5f5;strokeColor=#666666;fillColor=#fad9d5;strokeColor=#ae4132;" vertex="1" parent="1">
@@ -3760,7 +3760,7 @@
         <mxCell id="p7_FB" value="Backend compartido · repo Society-TypeScript/api (Express + Prisma en Vercel, D-38)" style="rounded=1;arcSize=1;whiteSpace=wrap;html=1;fillColor=#f3f7fd;strokeColor=#1a4fa3;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=40;spacingTop=4;fontSize=16;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="990" y="120" width="1370" height="880" as="geometry" />
         </mxCell>
-        <mxCell id="p7_FD" value="Despliegue · planes gratuitos (salvo el saldo de Higgsfield)" style="rounded=1;arcSize=1;whiteSpace=wrap;html=1;fillColor=#f3f7fd;strokeColor=#1a4fa3;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=40;spacingTop=4;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="p7_FD" value="Despliegue · planes gratuitos (salvo las imágenes de Nano Banana 3)" style="rounded=1;arcSize=1;whiteSpace=wrap;html=1;fillColor=#f3f7fd;strokeColor=#1a4fa3;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=40;spacingTop=4;fontSize=16;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="40" y="1060" width="2320" height="200" as="geometry" />
         </mxCell>
         <mxCell id="p7_legend" value="Leyenda" style="rounded=1;arcSize=1;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#8c8c8c;dashed=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=4;fontSize=16;fontStyle=1;" vertex="1" parent="1">
@@ -3832,7 +3832,7 @@
         <mxCell id="p7_wk" value="Worker: rutas /trabajos de la misma API (lo activa Supabase)&lt;br&gt;reclamar_trabajo() · análisis · plan · imágenes · publicar · tokens (guarda las imágenes en Storage)" style="rounded=0;whiteSpace=wrap;html=1;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
           <mxGeometry x="1990" y="375" width="340" height="120" as="geometry" />
         </mxCell>
-        <mxCell id="p7_ext" value="Places Details · web del local · Gemini capa gratuita (D-08) · Higgsfield Nano Banana Pro (D-07) · Instagram (publicar)" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;size=16;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+        <mxCell id="p7_ext" value="Places Details · web del local · Gemini capa gratuita (D-08) · Nano Banana 3 (D-39) · Instagram (publicar)" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;size=16;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
           <mxGeometry x="1990" y="580" width="340" height="110" as="geometry" />
         </mxCell>
         <mxCell id="p7_gp" value="Google Places (búsqueda y fotos)" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;size=16;whiteSpace=wrap;html=1;fontSize=12;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">

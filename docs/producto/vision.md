@@ -26,7 +26,7 @@ Negocios de hostelería: restaurantes, bares y cafés. Está pensado para el due
 5. **Crear contenido.** Idea, estética y fotos del local, y Society genera la pieza, que se puede retocar con hasta tres cambios por diapositiva ([06](../diseno/pantallas/06-crear-contenido.md) a [09](../diseno/pantallas/09-contenido-creado.md)).
 6. **Publicar.** La pieza sale en Instagram ([09P. Publicar contenido](../diseno/pantallas/09p-publicar-contenido.md)).
 
-Las piezas son carruseles de 3 a 5 imágenes 4:5 e historias de 1 a 3 pantallas 9:16. El texto y el análisis los hace Gemini y las imágenes, Nano Banana Pro en Higgsfield.
+Las piezas son carruseles de 3 a 5 imágenes 4:5 e historias de 1 a 3 pantallas 9:16. El texto y el análisis los hace Gemini y las imágenes, Nano Banana 3 con la misma API de Gemini.
 
 ## Dónde se usa
 
